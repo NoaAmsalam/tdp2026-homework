@@ -1,0 +1,1 @@
+-- No seed data needed — tables are managed by JPA/Hibernate

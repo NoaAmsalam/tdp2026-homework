@@ -1,0 +1,2 @@
+-- Hibernate (JPA) creates tables automatically via ddl-auto: update
+-- This file is kept empty intentionally
